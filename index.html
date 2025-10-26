@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Personal Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="favicongrid.ico">
+</head>
+<body>
+    <div class="dashboard">
+        <!-- Боковая панель -->
+        <aside class="sidebar">
+          <div class="logo">📊 Dashboard</div>
+          <nav class="sidebar-nav">
+                <a href="#" class="nav-item active">🏠 Главная</a>
+                <br>
+                <a href="#" class="nav-item">📈 Аналитика</a>
+                <br>
+                <a href="#" class="nav-item">✅ Задачи</a>
+                <br>
+                <a href="#" class="nav-item">👥 Команда</a>
+                <br>
+                <a href="#" class="nav-item">⚙️ Настройки</a>
+            </nav>
+        </aside>
+        
+        
+        <!-- Основной контент -->
+        <main class="main-content">
+            <header class="header">
+                <h1> Добро пожаловать! </h1>
+                 <button class="theme-toggle">🌙 Тёмная тема</button>
+                 <div class="user-info">👤 Имя пользователя</div>
+            </header>
+            
+            <section class="stats">
+                 <h2>📊 Статистика</h2>
+                <div class="stats-grid">
+                    <div class="stat-card">Посетители: 1,234</div>
+                    <div class="stat-card">Продажи: $5,678</div>
+                    <div class="stat-card">Задачи: 12/15</div>
+                    <div class="stat-card">Рейтинг: 4.8★</div>
+                </div>
+            </section>
+            <section class="tasks">
+                 <h2>✅ Мои задачи</h2>
+                 <br>
+                <ul class="task-list">
+                    <li>Завершить проект Dashboard</li>
+                    <li>Изучить CSS Grid</li>
+                    <li>Создать портфолио</li>
+                </ul>
+            </section>
+            <section class="activity">
+                 <h2>👥 Активность</h2>
+                 <br>
+                <div class="activity-item">Задача завершена</div>
+                <br>
+                <div class="activity-item">Новый проект создан</div>
+            </section>
+            <section class="quick-access">
+                 <h2>🎯 Быстрый доступ</h2>
+                 <br>
+                <div class="quick-buttons">
+                    <button>Новая задача</button>
+                    <button>Отчёт</button>
+                    <button>Настройки</button>
+                </div>
+            </section>
+        </main>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
