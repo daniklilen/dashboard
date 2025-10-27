@@ -173,6 +173,33 @@ h2 {
             "quick";
         grid-template-columns: 1fr;
     }
+       .header {
+        flex-direction: column; /* Заголовок и кнопки вертикально */
+        gap: 15px;
+        text-align: center;
+    }
+    
+    .header h1 {
+        margin-bottom: 10px;
+    }
+    
+    /* Контейнер для кнопок */
+    .header-controls {
+        display: flex;
+        justify-content: center;
+        gap: 15px;
+        width: 100%;
+    }
+    
+    .theme-toggle {
+        padding: 8px 16px;
+        font-size: 14px;
+    }
+    
+    .user-info {
+        padding: 8px 16px;
+        font-size: 14px;
+    }
 }
 body.dark-theme {
     background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
@@ -244,15 +271,4 @@ body.dark-theme .activity,
 body.dark-theme .quick-access {
     background: #2d3748;
     color: #e0e0e0;
-}
-/* Адаптивность для тёмной темы */
-@media (max-width: 768px) {
-    .header-controls {
-        flex-direction: column;
-        gap: 10px;
-    }
-    
-    .theme-toggle {
-        margin-right: 0;
-    }
 }
